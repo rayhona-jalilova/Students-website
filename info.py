@@ -1,37 +1,13 @@
 class Students:
-    pass
+    def __init__(self, name, age, id, gpa):
+        self.name = name
+        self.age = age
+        self.id = id
+        self.gpa = gpa
 
+student1 = Students("Мэри Шелли", 21, 1, 3.8)
+student2 = Students("Марко Поло", 22, 2, 3.5)
+student3 = Students("Альберт Эйнштейн", 23, 3, 3.9)
+student4 = Students("Никола Тесла", 24, 4, 3.7)
 
-student1 = Students()
-student2 = Students()
-student3 = Students()
-student4 = Students()
-
-student1.name = "Мэри Шелли"
-student1.age = 21
-student1.id = 1
-student1.gpa = 3.8
-
-student2.name = "Марко Поло"
-student2.age = 22
-student2.id = 2
-student2.gpa = 3.5
-
-student3.name = "Альберт Эйнштейн"
-student3.age = 23
-student3.id = 3
-student3.gpa = 3.9
-
-students = [student1, student2, student3]
-
-
-
-student4.name = "Никола Тесла"
-student4.age = 24
-student4.id = 4
-student4.gpa = 3.7
-
-students.append(student4)
-
-for student in students:
-    print(f"Имя: {student.name}, Возраст: {student.age}, ID: {student.id}, GPA: {student.gpa}")
+print(f"His name is {student1.name}, his age is {student1.age} and his id is {student1.id}, his gpa is {student1.gpa}")
